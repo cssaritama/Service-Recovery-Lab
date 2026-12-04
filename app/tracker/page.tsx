@@ -8,9 +8,8 @@ export default function Tracker() {
       <h1>Work with acceptance criteria.</h1>
       <p>
         This tracker predates domain implementation. Each task defines observable acceptance
-        criteria and moves to done only when they are verified. Roles and hand-offs are described in
-        docs/agent-team.md; the history of each change is in docs/agent-work-log.md. Status reflects
-        recorded work, not an external assessment.
+        criteria and moves to done only when they are verified. Status reflects recorded work, not
+        an external assessment.
       </p>
       {tracker.tasks.map(t => (
         <article className="panel" key={t.id}>
@@ -34,8 +33,8 @@ export default function Tracker() {
         </article>
       ))}
       <p>
-        Source: public/tracker.json. Actual agent work logs and execution evidence are included in
-        the source distribution. Last update: {tracker.updated}.
+        Source: public/tracker.json. Execution evidence is included in the source distribution. Last
+        update: {tracker.updated}.
       </p>
     </main>
   );

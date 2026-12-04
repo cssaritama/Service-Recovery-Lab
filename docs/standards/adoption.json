@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "standard": "Systems Studio Engineering Standard",
+  "version": "2.8.0",
+  "source_revision": "ea5d00b3ae2014d9133caa596133cf2bb0cae411",
+  "source_state": "committed",
+  "profile": "product",
+  "distribution": "public",
+  "files": {
+    "docs/standards/PROJECT_STANDARDS.md": "4f7e94aa87a1855b9efb94b4e7099e99f70f449eebf95c829f231463e10f54d8",
+    "docs/standards/DATA_CLASSIFICATION.md": "4d08384aabed205a5117aedb12566171a679b0f637e048869bcd9f5be7eae5cb",
+    "docs/standards/templates/ADR_TEMPLATE.md": "d6ad73a63e8a78d67f1dc2643ba1f3e693edb968009e798fa702de7610a46402",
+    "docs/standards/templates/SPEC_TEMPLATE.md": "558d305e815c2b42937b31f579e4a4821a714d614f9f05fe126941ab2027bbd9",
+    "docs/standards/templates/VERIFICATION_TEMPLATE.md": "0fb9a975d7de86d4ce80c812e4801eba4ead6b28837705576494fc6ef503cb99",
+    "docs/standards/templates/CHECKPOINT_TEMPLATE.md": "40dd991449425c21f9a1f3a2d10508881fb1fd851650bb90e659f79ac718743c",
+    "docs/standards/PROFILE.md": "680e18de6f0f34d894b00e38e86096b6cc4a7c81d49acd1a2b3cffb916f079f5",
+    "docs/standards/.gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+  }
+}

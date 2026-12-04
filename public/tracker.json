@@ -10,8 +10,8 @@
         "Problem, user and limits documented before domain code",
         "Observable acceptance scenarios recorded"
       ],
-      "agent": "Product agent",
-      "evidence": ["docs/product-spec.md", "docs/agent-work-log.md (SRL-01 entry)"]
+      "agent": "Product",
+      "evidence": ["docs/product-spec.md"]
     },
     {
       "id": "SRL-02",
@@ -22,7 +22,7 @@
         "Atomic capacity and idempotent reservations",
         "Persistence after restart"
       ],
-      "agent": "Implementation agent",
+      "agent": "Implementation",
       "evidence": [
         "Integration tests: session isolation, concurrent bookings, persistence after reopen",
         "lib/recovery/repository.ts (revision compare-and-swap)"
@@ -38,7 +38,7 @@
         "Unsupported faults escalate",
         "Live positive and negative verification"
       ],
-      "agent": "Implementation agent",
+      "agent": "Implementation",
       "evidence": [
         "Integration tests: alert invokes responder (both faults), unknown failure escalates, failed verification, stale and concurrent agent runs",
         "evidence/example-recovery.json",
@@ -55,7 +55,7 @@
         "Responsive keyboard-operable UI",
         "Sanitized evidence export"
       ],
-      "agent": "Implementation agent",
+      "agent": "Implementation",
       "evidence": [
         "Browser tests 1 and 4",
         "docs/screenshots/*.png",
@@ -73,7 +73,7 @@
         "Concurrency and isolation covered",
         "Browser recovery journey verified"
       ],
-      "agent": "Verification agent",
+      "agent": "Verification",
       "evidence": [
         "npm test: 40/40 unit + adviser + OpenTelemetry + report + integration, 5/5 browser",
         "Mobile overflow defect found and fixed during review"
@@ -89,7 +89,7 @@
         "Automatic dev deployment and manual production promotion configured",
         "Rollback procedure supplied and checked where possible"
       ],
-      "agent": "Delivery agent",
+      "agent": "Delivery",
       "evidence": [
         "Dockerfile, compose.yaml, .github/workflows/*",
         "Quality gate green on GitHub, including the container job",
@@ -106,10 +106,10 @@
         "ZIP contains source, lockfile and evidence without secrets",
         "Remaining owner actions explicitly stated"
       ],
-      "agent": "Delivery agent",
+      "agent": "Delivery",
       "evidence": [
         "Public URL: https://service-recovery-lab.cssaritama.workers.dev",
-        "README.md, docs/reviewer-guide.md, docs/deployment.md",
+        "README.md, docs/deployment.md",
         "Production smoke test 2026-10-25: booking, alert, AI-advised repair, verified recovery (201/422/persisted)"
       ]
     }

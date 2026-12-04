@@ -57,22 +57,7 @@ These principles come from data and AI leadership practice, and the code enforce
 | **AI governance** | Bounded autonomy, a model as second opinion rather than decision-maker, human escalation for the unknown, and an audit trail of what the model proposed. |
 | **Operations** | Journey-level alerting, an on-call agent, verified recovery, runbooks, and OpenTelemetry evidence that is portable to any observability platform. |
 | **Delivery** | 40 automated tests plus 5 browser journeys, enforced code style, CI on every change, automatic deployment to development, approved production promotion and one-click rollback. |
-| **Leadership** | A human-led team of AI agents with defined roles, a public tracker, and independent verification before anything counts as done. |
-
-## How it was built: one lead, a team of AI agents
-
-I led this project as product owner and engineering lead for a small team of AI coding agents. I set the goals and constraints, directed the evaluation of more than a dozen candidate problems, approved the specification and scope, and own every release.
-
-The agents worked as product, implementation, verification and delivery roles:
-
-- the specification came before code;
-- every task has acceptance criteria in a public tracker;
-- verification was done by a different agent and tool than implementation;
-- each session left an honest work log, failures included.
-
-This is the operating model I advocate for organisations adopting AI: **humans set direction and guardrails, agents execute, and independent verification decides what is true.** Details: [agent team and process](docs/agent-team.md) · [work log](docs/agent-work-log.md) · [tracker](public/tracker.json).
-
----
+| **Leadership** | Specification before code, a public tracker with acceptance criteria, and independent verification before anything counts as done. |
 
 ## Where this goes next
 
@@ -222,13 +207,13 @@ worker/                Cloudflare Worker entry point
 tests/                 unit, adviser, OpenTelemetry, integration and browser tests
 scripts/               local runner, tests, smoke test, benchmark, demo capture, cloud config, tracker sync
 .github/workflows/     CI, deploy-development, deploy-production (manual), rollback
-docs/                  strategy, decisions (ADRs), spec, architecture, agent team, testing, operations, deployment, reviewer guide
+docs/                  strategy, decisions (ADRs), spec, architecture, testing, operations, deployment
 evidence/              demo recording, evidence export, benchmark, console check
 ```
 
-## For reviewers
+## Course
 
-This repository is also my capstone for the [AI Dev Tools Zoomcamp](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/project) (DataTalks.Club). The criterion-by-criterion evidence, with files, commands and tests, is in **[docs/reviewer-guide.md](docs/reviewer-guide.md)**, and [AGENTS.md](AGENTS.md) is the entry point for the agent context. All documentation is in English and all data is synthetic.
+This repository was also my capstone for the [AI Dev Tools Zoomcamp](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/project) (DataTalks.Club). All documentation is in English and all data is synthetic.
 
 ## About the author
 

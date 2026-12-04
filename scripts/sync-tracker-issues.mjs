@@ -45,7 +45,7 @@ for (const task of tracker.tasks) {
     ...task.acceptance.map(a => `- [${task.status === 'done' ? 'x' : ' '}] ${a}`),
     ...(task.evidence?.length ? ['', '### Evidence', ...task.evidence.map(e => `- ${e}`)] : []),
     '',
-    `_Source of truth: \`public/tracker.json\` (updated ${tracker.updated}). Work history: \`docs/agent-work-log.md\`._`,
+    `_Source of truth: \`public/tracker.json\` (updated ${tracker.updated})._`,
   ].join('\n');
   const issue = existing.find(i => i.title.startsWith(`[${task.id}]`));
   const statusLabel = `status:${task.status}`;
@@ -101,7 +101,7 @@ for (const task of tracker.tasks) {
       '--reason',
       'completed',
       '--comment',
-      'Acceptance criteria met; see docs/agent-work-log.md.',
+      'Acceptance criteria met; see public/tracker.json.',
     ]);
   if (task.status !== 'done' && state === 'CLOSED') gh(['issue', 'reopen', String(number)]);
 }

@@ -7,7 +7,7 @@ body:
     id: role
     attributes:
       label: Responsible role
-      description: Product, Implementation, Verification or Delivery agent (see docs/agent-team.md)
+      description: Product, Implementation, Verification or Delivery
     validations: { required: true }
   - type: textarea
     id: acceptance

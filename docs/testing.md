@@ -118,4 +118,4 @@ A second run on the same day covered the container. After the runtime-permission
 
 **Production (Cloudflare Workers, 2026-10-25):** `scripts/smoke.mjs` against https://service-recovery-lab.cssaritama.workers.dev passed, with health, booking, alert, Workers AI-advised repair and verified recovery (201/422/persisted).
 
-The independent run found one real defect: horizontal overflow of the mobile navigation on narrow screens with wider system fonts. It was fixed in `app/globals.css`, and the mobile test now passes on both platforms. See [agent-work-log.md](agent-work-log.md).
+The independent run found one real defect: horizontal overflow of the mobile navigation on narrow screens with wider system fonts. It was fixed in `app/globals.css`, and the mobile test now passes on both platforms.
